@@ -261,6 +261,9 @@ def localize_html(path: Path, root: Path, ui: dict[str, str], terms: dict[str, d
     migrated_terms["personalities"]["喜欢猫咪"] = terms["personalities"]["Cat lover"]
     choice_span = '<span class="text-[10.5px] leading-[1.15] font-light tracking-[0.16em] text-gray-500 md:block dark:text-gray-400">{}</span>'
     localized = source.replace("".join(choice_span.format(char) for char in "CHOOSE"), "".join(choice_span.format(char) for char in ui["CHOOSE"]))
+    if path.is_relative_to(root / "c"):
+        for original, translation in terms.get("commentary", {}).items():
+            localized = localized.replace(original, translation, 1)
     parser = HtmlCopyRewriter(localized, copy, migrated_terms)
     parser.feed(localized)
     parser.close()
@@ -287,6 +290,7 @@ def generate_browser_maps(root: Path, ui: dict[str, str], terms: dict[str, dict[
 
 def localize_copy(root: Path) -> int:
     ui, terms = load_copy_data(root)
+    terms["commentary"] = load_object(root / "data" / "cn-commentary.json", "commentary")
     assets = sorted(path for path in (root / "assets").glob("*.js") if not path.name.startswith("cn-"))
     if not assets:
         raise ValueError("No assets/*.js bundles found")
@@ -322,6 +326,7 @@ def localize_copy(root: Path) -> int:
     ], (UI_IMPORT, TERMS_IMPORT))
 
     patch_bundle(detail, "character details and shared terms", [
+        ("__html:r.commentary", "__html:cnTerms.commentary?.[r.commentary]??r.commentary", 1),
         ("name:`Tier`", "name:cnUi[\"Tier\"]??`Tier`", 1),
         ("name:`Weapon`", "name:cnUi[\"Weapon\"]??`Weapon`", 1),
         ("name:`Armor`", "name:cnUi[\"Armor\"]??`Armor`", 1),

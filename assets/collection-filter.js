@@ -1,7 +1,7 @@
-import {cnNames} from './cn-names.js?v=aadc6b4789a0';
+import {cnNames} from './cn-names.js?v=852b0947984e';
 import {translateAlias} from './cn-aliases.js?v=419f47e10abd';
-import {translateVerified} from './cn-verified.js?v=1da74c9ef4dd';
-import {cnTerms} from './cn-terms.js?v=5c106893cf4a';
+import {translateVerified} from './cn-verified.js?v=123be1c95ea2';
+import {cnTerms} from './cn-terms.js?v=93c3e7a72cd5';
 
 export const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 export const displayName = character => cnNames[character.name] ?? character.name;
