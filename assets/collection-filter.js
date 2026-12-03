@@ -1,6 +1,6 @@
-import {cnNames} from './cn-names.js?v=852b0947984e';
+import {cnNames} from './cn-names.js?v=34ea85ccbf05';
 import {translateAlias} from './cn-aliases.js?v=419f47e10abd';
-import {translateVerified} from './cn-verified.js?v=123be1c95ea2';
+import {translateVerified} from './cn-verified.js?v=41ced7960fed';
 import {cnTerms} from './cn-terms.js?v=93c3e7a72cd5';
 
 export const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

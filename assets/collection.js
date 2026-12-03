@@ -1,5 +1,5 @@
 import {createCollectionStore, COLLECTION_STORAGE_KEY, MAX_IMPORT_BYTES} from './collection-data.js?v=4314887c04fa';
-import {displayName, filterOptions, emptyFilters, matchesCharacter, readPublicFilters, publicFilterSearch} from './collection-filter.js?v=cd911ed825c3';
+import {displayName, filterOptions, emptyFilters, matchesCharacter, readPublicFilters, publicFilterSearch} from './collection-filter.js?v=0152bf352f0a';
 import {exportCollectionImage, imageSources, rememberCollectionImage} from './collection-export.js?v=ba0751dfda40';
 import {loadCollectionCatalog} from './collection-catalog.js?v=b51f7f5dd12e';
 import {otherForms} from './collection-forms.js?v=c4169ee85442';

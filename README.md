@@ -116,7 +116,7 @@ python3 scripts/refresh-rankings.py --source-dir /path/to/upstream
 
 | 文件 | 内容 |
 | --- | --- |
-| `data/cn-names.json` | 308 条角色名称映射 |
+| `data/cn-names.json` | 311 条角色名称映射 |
 | `data/cn-ui.json` | 52 条界面文案 |
 | `data/cn-terms.json` | 153 条筛选、分类及详情术语 |
 | `data/cn-verified.json` | 295 条已核实国服译名：256 条书籍/材料、24 条副本、15 条个性 |
@@ -139,7 +139,7 @@ python3 scripts/check-cn.py
 
 已核实的书籍、副本和个性翻译用于角色名已有中文映射的详情页。尚未核实的译名及仅有英文名的角色保留原文；仙华 AS 的转职书籍全名仍待核实。
 
-- 待核实的 20 项及冲突候选：[待核实国服译名](reports/待核实国服译名.md)。
+- 待核实的 21 项及冲突候选：[待核实国服译名](reports/待核实国服译名.md)。
 - AC 别名的国服来源：[AC 别名国服来源](reports/AC别名国服来源.md)。
 
 运行时使用 JSON 映射及生成的 JS 文件，不依赖翻译工作簿或来源证据文件。
