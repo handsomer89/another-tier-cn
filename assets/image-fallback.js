@@ -1,4 +1,4 @@
-import { imageVersions } from './image-manifest.js?v=36ed4f782854';
+import { imageVersions } from './image-manifest.js?v=ba55caeea422';
 
 const CDN = 'https://res.cloudinary.com/ryanditjia/image/upload/';
 const mirror = new URL('../mirror-images/', import.meta.url);

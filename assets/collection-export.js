@@ -1,5 +1,5 @@
 import { getCharacterStatus } from "./collection-data.js?v=4314887c04fa";
-import { imageSourcesForURL } from './image-fallback.js?v=5c58a213a051';
+import { imageSourcesForURL } from './image-fallback.js?v=e8f3cfeab67e';
 
 // Render catalog snapshots; page images are optional resources, never the character list.
 const CDN = "https://res.cloudinary.com/ryanditjia/image/upload/";

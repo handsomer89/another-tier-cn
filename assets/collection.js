@@ -1,9 +1,9 @@
 import {createCollectionStore, COLLECTION_STORAGE_KEY, MAX_IMPORT_BYTES} from './collection-data.js?v=4314887c04fa';
 import {displayName, filterOptions, emptyFilters, matchesCharacter, readPublicFilters, publicFilterSearch} from './collection-filter.js?v=0152bf352f0a';
-import {exportCollectionImage, imageSources, rememberCollectionImage} from './collection-export.js?v=ba0751dfda40';
+import {exportCollectionImage, imageSources, rememberCollectionImage} from './collection-export.js?v=4b282e966cb5';
 import {loadCollectionCatalog} from './collection-catalog.js?v=b51f7f5dd12e';
 import {otherForms} from './collection-forms.js?v=c4169ee85442';
-import {installImageFallback, setImageSource} from './image-fallback.js?v=5c58a213a051';
+import {installImageFallback, setImageSource} from './image-fallback.js?v=e8f3cfeab67e';
 
 const $ = id => document.getElementById(id);
 const labels = {unowned:'未拥有',owned:'拥有（未星导）',awakened:'已星导'};
